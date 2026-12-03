@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the paper and this artefact as below."
+title: "An independent reproduction and soundness audit of a claimed Lean 4 formalization of the Riemann Hypothesis: artefact"
+type: software
+authors:
+  - family-names: Dey
+    given-names: Robin
+    affiliation: "OpenKalki"
+    email: "openkalki@proton.me"
+version: "1.0"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24792315"
+repository-code: "https://github.com/openkalki-org/riemann-audit"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - kernel re-checking
+  - reproducibility
+  - Riemann Hypothesis
+preferred-citation:
+  type: article
+  title: "An independent reproduction and soundness audit of a claimed Lean 4 formalization of the Riemann Hypothesis"
+  authors:
+    - family-names: Dey
+      given-names: Robin
+      affiliation: "OpenKalki"
+  year: 2026
+  notes: "arXiv identifier to be added after announcement."
